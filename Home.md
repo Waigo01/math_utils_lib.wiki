@@ -1,6 +1,3 @@
-[![crates.io](https://img.shields.io/badge/crates.io-orange?style=for-the-badge&logo=rust)](https://crates.io/crates/math_utils_lib)
-[![docs.rs](https://img.shields.io/badge/docs.rs-gray?style=for-the-badge&logo=docs.rs)](https://docs.rs/math_utils_lib/latest/math_utils_lib/)
-
 This repo/crate provides a number of math utilities:
 
 - Parsing and evaluating expressions containing a combination of matrices, vectors and scalars.
@@ -8,3 +5,11 @@ This repo/crate provides a number of math utilities:
 - Exporting a LaTeX document from a collection of parsed and evaluated expressions.
 
 :warning: This repo/crate has not hit 1.0.0 yet, breaking changes are bound to happen!
+
+**Major features include:**
+
+- Parsing and evaluating calculations with matrices, vectors and scalars.
+- A recursive parsing implementation allowing for calculations withing matrices and vectors.
+- An inbuilt equation solver for solving linear and non-linear systems of equations, accessible through a custom "function".
+- An evaluator based on combinatorics for combining multiple results from equations or sqrt with other operations.
+- Inbuilt quality of life functions for exporting results to latex.

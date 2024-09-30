@@ -6,4 +6,4 @@ The library also provides a convenient enum, in which all information of an eval
 let step = Step::Calc { term: parsed_expr, result: res, variable_save: Some("x".to_string()) };
 ```
 
-If you also want to render the latex string into a PNG, SVG or a PDF you can enable the "output" feature in Cargo.toml. This will add some external libraries and helper functions, which are used to render a latex string.
+If you also want to render the latex string into a PNG, SVG or a PDF you can enable the `output` feature in Cargo.toml. This will add some external libraries and helper functions, which are used to render a latex string.
