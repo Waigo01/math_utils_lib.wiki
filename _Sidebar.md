@@ -16,14 +16,14 @@
 
 # Examples
 
-**[Boolean Examples](https://github.com/Waigo01/math_utils_lib/wiki/BooleanExamples)**
+**[Boolean Examples](https://github.com/Waigo01/math_utils_lib/wiki/Boolean-Examples)**
 
-**[Linear Algebra Examples](https://github.com/Waigo01/math_utils_lib/wiki/LinearAlgebraExamples)**
+**[Linear Algebra Examples](https://github.com/Waigo01/math_utils_lib/wiki/LinearAlgebra-Examples)**
 
-**[List Examples](https://github.com/Waigo01/math_utils_lib/wiki/ListExamples)**
+**[List Examples](https://github.com/Waigo01/math_utils_lib/wiki/List-Examples)**
 
-**[Equation Examples](https://github.com/Waigo01/math_utils_lib/wiki/EquationExamples)**
+**[Equation Examples](https://github.com/Waigo01/math_utils_lib/wiki/Equation-Examples)**
 
-**[Calculus Examples](https://github.com/Waigo01/math_utils_lib/wiki/CalculusExamples)**
+**[Calculus Examples](https://github.com/Waigo01/math_utils_lib/wiki/Calculus-Examples)**
 
-**[Complex Numbers Examples](https://github.com/Waigo01/math_utils_lib/wiki/ComplexExamples)**
+**[Complex Numbers Examples](https://github.com/Waigo01/math_utils_lib/wiki/Complex-Examples)**
